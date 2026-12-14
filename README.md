@@ -4,10 +4,6 @@ Selected work across cloud computer vision, enterprise networking, and microproc
 
 ## Projects
 
-### [Texture-Preserving Diffusion Virtual Try-On](projects/tpd-cloud-virtual-try-on/README.md)
-**Alibaba Cloud PAI-DSW · June 2026**  
-Reproduced GPU-based virtual try-on inference with a released TPD checkpoint and VITON-HD data. Set up a Linux/Conda cloud environment, resolved deployment issues, and collected result samples.
-
 ### [Enterprise Edge and SD-WAN Technical Analysis](projects/enterprise-edge-sdwan/README.md)
 **Network Architecture Analysis · 2026**  
 Analyzed WAN and SD-WAN architectures, application-aware routing, encrypted overlays, resiliency, SASE, and Zero Trust in an engineering report.
