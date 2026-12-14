@@ -1,0 +1,38 @@
+# Large model files and private runtime artifacts
+checkpoints/
+datasets/
+train_logs/
+inference_logs/
+*.ckpt
+*.pth
+*.pt
+
+# Environment and local credentials
+.env
+.env.*
+!.env.example
+.conda/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# OS/editor metadata and temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+._*
+*.tmp
+*.bak
+*.log
+*.swp
+*.swo
+*.zip
+*.7z
+*.rar
+
+# Private coursework and local reports
+*.docx
+*.pdf
+*.ipynb
+
