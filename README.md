@@ -20,13 +20,10 @@ Compared three TF-IDF models on AG News; the selected word n-gram LinearSVC reac
 **Applied NLP Experiment · 2026**  
 Explored encoder-decoder GRUs and Bahdanau attention, with training-loss and attention-alignment visualizations.
 
-### [Gemini Order Lookup with Function Calling](projects/gemini-order-tool-calling/README.md)
-**LLM Agents · 2026**  
-Built a Python example where Gemini requests a local order-lookup function, receives its result, and answers using sample data.
 
 ## Focus areas
 
-Cloud GPU inference · Computer vision · Diffusion models · Linux and Conda · Enterprise networking · SD-WAN · 8086 assembly · Peripheral interfacing · LLM agents · tool calling
+Cloud GPU inference · Computer vision · Diffusion models · Linux and Conda · Enterprise networking · SD-WAN · 8086 assembly · Peripheral interfacing
 
 ## Notes on scope and reuse
 
